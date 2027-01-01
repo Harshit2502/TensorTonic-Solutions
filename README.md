@@ -65,6 +65,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Value Iteration Step](https://www.tensortonic.com/problems/value-iteration-step?utm_source=github&utm_medium=community&utm_campaign=solutions) | Perform one Bellman optimality update across states and actions for a tabular Markov decision process. |
 | [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a learning-rate schedule with linear warmup followed by linear decay across training steps. |
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
+| [Split Documents into Retrieval Chunks](https://www.tensortonic.com/projects/rag-agent/rag-load-documents?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/mehtaharshit163?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
